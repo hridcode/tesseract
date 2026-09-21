@@ -118,3 +118,11 @@ I added the BOM today and got the files ready for production. This took a long t
 ![BOM](/photos/journal-082926-01.png)
 
 Time spent: **3 hours**
+
+# September 21: Fixed PCB
+
+I took a break on this project to work on other things, and I learned some new things about KiCad and PCB design. For one, I realized that I never used to connect all the power pins of the MCU to the +3V3 power line, which might make the MCU malfunction. Additionally, I learned about the "Tune Length of Single Track" tool in KiCad, and remembered that my USB tracks weren't length-tuned. So, I added those quick fixes in. Length-tuned the USB, I2S, and SD card tracks, and connected the +3V3 pins together.
+
+![New PCB changes](/photos/journal-092126-01.png)
+
+Time spent: **0.5 hours**

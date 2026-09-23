@@ -13,9 +13,11 @@ Tesseract is a retro-style MP3 player with audio output to speakers and headphon
 
 ## Pictures
 
-|Schematic|PCB|Case|
+|Schematic|PCB|Assembly|
 |---|---|---|
 |![Schematic](photos/schematic.png)|![PCB](photos/pcb.png)|![Case](photos/case.png)|
+
+Note: I could not find an appropriate model for the screen.
 
 ## BOM
 

@@ -38,6 +38,7 @@ Note: I could not find an appropriate model for the screen.
 |0402 470Ω resistor|2|$0.010|[LCSC](https://www.lcsc.com/product-detail/C25117.html)|
 |0603 20KΩ resistor|2|$0.008|[LCSC](https://www.lcsc.com/product-detail/C4184.html)|
 |0402 10Ω resistor|1|$0.003|[LCSC](https://www.lcsc.com/product-detail/C25077.html)|
+|0402 100Ω resistor|4|$0.001|[LCSC](https://www.lcsc.com/product-detail/C22775.html)|
 |0402 10KΩ resistor|4|$0.019|[LCSC](https://www.lcsc.com/product-detail/C25531.html)|
 |0603 27Ω resistor|2|$0.007|[LCSC](https://www.lcsc.com/product-detail/C25190.html)|
 |0402 33Ω resistor|1|$0.008|[LCSC](https://www.lcsc.com/product-detail/C25105.html)|
@@ -52,7 +53,7 @@ Note: I could not find an appropriate model for the screen.
 |PJ-242 switching audio jack|1|$0.138|[LCSC](https://www.lcsc.com/product-detail/C431536.html)|
 |8Ω 0.5W 20mm speaker|1|$2.690|[AliExpress](https://www.aliexpress.us/item/3256809939513877.html)|
 |IP5306|1|$0.299|[LCSC](https://www.lcsc.com/product-detail/C181692.html)|
-|XC6206P332MR|1|$0.147|[LCSC](https://www.lcsc.com/product-detail/C5446.html)|
+|AMS1117-3.3|1|$0.206|[LCSC](https://www.lcsc.com/product-detail/C6186.html)|
 |3.7V 2000mAh lithium polymer battery|1|$6.990|[AliExpress](https://www.aliexpress.us/item/3256802733222186.html)|
 |AS5600-ASOT|1|$1.436|[LCSC](https://www.lcsc.com/product-detail/C499458.html)|
 |Diametric magnet|1|$0.199|[AliExpress](https://www.aliexpress.us/item/3256810578708839.html)|
@@ -61,7 +62,7 @@ Note: I could not find an appropriate model for the screen.
 |3-pin SPDT slide switch|1|$4.950|[AliExpress](https://www.aliexpress.us/item/3256809632258636.html)|
 |PCB|1|$1.400|[JLCPCB](https://cart.jlcpcb.com/quote?stencilLayer=4&stencilWidth=65&stencilLength=100&stencilCounts=5&plateType=1&spm=Jlcpcb.Homepage.1010)|
 |Resin printed parts|5|$8.640|[JLC3DP](https://jlc3dp.com/3d-printing-quote?queryMaterialTechnicsId=1)|
-|**Total**||**$40.166**||
+|**Total**||**$40.2057**||
 
 ## Notes
 

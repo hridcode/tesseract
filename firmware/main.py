@@ -127,4 +127,3 @@ while True:
             pass
 
         wave_current_frame += 512 
-        

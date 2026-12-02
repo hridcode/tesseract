@@ -126,3 +126,11 @@ I took a break on this project to work on other things, and I learned some new t
 ![New PCB changes](/photos/journal-092126-01.png)
 
 Time spent: **0.5 hours**
+
+# December 2: Fixed PCB again
+
+I returned to this project after learning some *more* things. For example, the IP5306 powerpad needs to be connected to ground, and a 100-ohm pull-up resistor needs to be added to the KEY pin. Also, the LCD display's pins were in reverse. I fixed those two and updated the BOM. Also, I included a new regulator (AMS1117-3.3) for the higher current limit.
+
+![New PCB changes](/photos/journal-120226-01.png)
+
+Time spent: **1 hour**

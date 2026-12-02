@@ -5570,10 +5570,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "Regulator_Linear:XC6206PxxxMR"
-			(pin_names
-				(offset 0.254)
-			)
+		(symbol "Regulator_Linear:AMS1117-3.3"
 			(exclude_from_sim no)
 			(in_bom yes)
 			(on_board yes)
@@ -5589,7 +5586,7 @@
 					)
 				)
 			)
-			(property "Value" "XC6206PxxxMR"
+			(property "Value" "AMS1117-3.3"
 				(at 0 3.175 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -5600,19 +5597,29 @@
 					(justify left)
 				)
 			)
-			(property "Footprint" "Package_TO_SOT_SMD:SOT-23-3"
-				(at 0 5.715 0)
+			(property "Footprint" "Package_TO_SOT_SMD:SOT-223-3_TabPin2"
+				(at 0 5.08 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(hide yes)
 				(effects
 					(font
 						(size 1.27 1.27)
-						(italic yes)
 					)
 				)
 			)
-			(property "Datasheet" "https://www.torexsemi.com/file/xc6206/XC6206.pdf"
+			(property "Datasheet" "http://www.advanced-monolithic.com/pdf/ds1117.pdf"
+				(at 2.54 -6.35 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "1A Low Dropout regulator, positive, 3.3V fixed output, SOT-223"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -5623,7 +5630,7 @@
 					)
 				)
 			)
-			(property "Description" "Positive 60-250mA Low Dropout Regulator, Fixed Output, SOT-23"
+			(property "ki_keywords" "linear regulator ldo fixed positive"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -5634,7 +5641,7 @@
 					)
 				)
 			)
-			(property "ki_keywords" "Torex LDO Voltage Regulator Fixed Positive"
+			(property "ki_fp_filters" "SOT?223*TabPin2*"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -5645,21 +5652,10 @@
 					)
 				)
 			)
-			(property "ki_fp_filters" "SOT?23?3*"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "XC6206PxxxMR_0_1"
+			(symbol "AMS1117-3.3_0_1"
 				(rectangle
-					(start -5.08 1.905)
-					(end 5.08 -5.08)
+					(start -5.08 -5.08)
+					(end 5.08 1.905)
 					(stroke
 						(width 0.254)
 						(type default)
@@ -5669,7 +5665,7 @@
 					)
 				)
 			)
-			(symbol "XC6206PxxxMR_1_1"
+			(symbol "AMS1117-3.3_1_1"
 				(pin power_in line
 					(at 0 -7.62 90)
 					(length 2.54)
@@ -7370,12 +7366,6 @@
 		(uuid "2536c103-e927-4bfc-9561-6d1ce6dfd142")
 	)
 	(junction
-		(at 273.05 128.27)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "27f4d044-41f7-4837-bbb8-db0a393bf078")
-	)
-	(junction
 		(at 57.15 26.67)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -7430,12 +7420,6 @@
 		(uuid "32f4c279-b08f-403e-9010-ef20eb39a374")
 	)
 	(junction
-		(at 134.62 154.94)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "391bd184-cbf5-4c57-94a1-ef9948e0e6f8")
-	)
-	(junction
 		(at 123.19 27.94)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -7472,6 +7456,12 @@
 		(uuid "4a22e5dd-7158-4421-9eb9-142184ed8e6a")
 	)
 	(junction
+		(at 273.05 128.27)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "4a3341b1-4f9c-4a55-b75e-61c92647c8b5")
+	)
+	(junction
 		(at 62.23 26.67)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -7488,6 +7478,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "4f54eb32-6b41-42c6-913b-4ed08af6c6ee")
+	)
+	(junction
+		(at 273.05 133.35)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "4fba2235-2603-4cb3-a5ab-7c32fd3ccaad")
 	)
 	(junction
 		(at 189.23 60.96)
@@ -7572,12 +7568,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "96b62c5d-8689-4a9e-a4b8-9d54a31b0f7c")
-	)
-	(junction
-		(at 273.05 133.35)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "98c10aaf-5e7e-4ed9-b412-ebae263a337d")
 	)
 	(junction
 		(at 67.31 26.67)
@@ -7742,6 +7732,12 @@
 		(uuid "f524d220-a278-45ca-8041-efc1d5d32455")
 	)
 	(junction
+		(at 134.62 154.94)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "f5e90d79-fbb4-4ff1-bef6-243009d3b985")
+	)
+	(junction
 		(at 57.15 21.59)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -7776,10 +7772,6 @@
 	(no_connect
 		(at 100.33 78.74)
 		(uuid "1ee9a01a-8a41-4067-a144-d07868bbbb3a")
-	)
-	(no_connect
-		(at 48.26 158.75)
-		(uuid "314bb4ee-5ef7-4e97-b475-71f4d9e6f007")
 	)
 	(no_connect
 		(at 100.33 76.2)
@@ -7852,10 +7844,6 @@
 	(no_connect
 		(at 186.69 153.67)
 		(uuid "ce641c37-8079-4f1e-b3aa-1ae454c56c55")
-	)
-	(no_connect
-		(at 83.82 179.07)
-		(uuid "d2c2dc5f-e595-431d-9f9d-0f5494f6d44a")
 	)
 	(no_connect
 		(at 100.33 71.12)
@@ -9811,6 +9799,16 @@
 	)
 	(wire
 		(pts
+			(xy 48.26 173.99) (xy 48.26 158.75)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "da46d054-75f8-40de-8b7a-cee5a7f049de")
+	)
+	(wire
+		(pts
 			(xy 210.82 35.56) (xy 214.63 35.56)
 		)
 		(stroke
@@ -10101,6 +10099,16 @@
 	)
 	(wire
 		(pts
+			(xy 85.09 179.07) (xy 83.82 179.07)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f650c4d7-b5b1-4e0f-9abd-b81d9b08f9b8")
+	)
+	(wire
+		(pts
 			(xy 86.36 50.8) (xy 87.63 50.8)
 		)
 		(stroke
@@ -10118,6 +10126,16 @@
 			(type default)
 		)
 		(uuid "f6c39f87-0f78-49c3-a132-0bb7b2d2a2c2")
+	)
+	(wire
+		(pts
+			(xy 38.1 173.99) (xy 40.64 173.99)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f762aeca-384d-4ff1-bc8f-47b1ae317358")
 	)
 	(wire
 		(pts
@@ -13421,6 +13439,209 @@
 		)
 	)
 	(symbol
+		(lib_id "KiCad:Conn_01x12")
+		(at 278.13 135.89 0)
+		(mirror x)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "2122011e-b28a-4e10-b6cb-3e59d91f7f05")
+		(property "Reference" "J3"
+			(at 280.67 135.8901 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "Conn_01x12"
+			(at 280.67 133.3501 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Connector_FFC-FPC:Hirose_FH12-12S-0.5SH_1x12-1MP_P0.50mm_Horizontal"
+			(at 278.13 135.89 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 278.13 135.89 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Generic connector, single row, 01x12, script generated (kicad-library-utils/schlib/autogen/connector/)"
+			(at 278.13 135.89 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "7"
+			(uuid "6224658b-c0c7-4bab-8ef9-ef701733463f")
+		)
+		(pin "5"
+			(uuid "4b1f020d-bd8a-4c07-ac96-99c8a7c086b4")
+		)
+		(pin "8"
+			(uuid "33b7408b-8ae7-4a42-84f6-fed53254fe4d")
+		)
+		(pin "11"
+			(uuid "93145fa8-c113-4618-b06c-0fe480876eff")
+		)
+		(pin "6"
+			(uuid "eb84ecb5-5fc2-43e9-81f2-97e81e360cfc")
+		)
+		(pin "4"
+			(uuid "af869cf4-37f0-4768-912a-33d5771dd676")
+		)
+		(pin "10"
+			(uuid "e6f4d2b4-0bb4-427e-a28a-e6bc3ee507ca")
+		)
+		(pin "12"
+			(uuid "727748bf-a927-46b7-adc8-981a091f34ed")
+		)
+		(pin "2"
+			(uuid "5fd46e41-5148-46fb-b9a7-7f14fdeb84b9")
+		)
+		(pin "9"
+			(uuid "fb05fde5-8b15-43ad-87d0-0aa26ddc0ef0")
+		)
+		(pin "3"
+			(uuid "0e36bb2d-0dc1-4296-af59-25fcb1dec364")
+		)
+		(pin "1"
+			(uuid "12dcb2b6-c04d-435f-b1e7-88c0538b5117")
+		)
+		(instances
+			(project "tesseract"
+				(path "/05ebba89-9ba9-43fd-9601-006823b523e2"
+					(reference "J3")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 44.45 173.99 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "23c9ba90-08da-44f7-b48e-c3cea59e3797")
+		(property "Reference" "R19"
+			(at 44.45 171.45 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "100"
+			(at 44.45 173.99 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.762 0.762)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+			(at 44.45 175.768 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 44.45 173.99 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 44.45 173.99 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "C25076"
+			(at 44.45 173.99 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "372af7fd-3303-4fa6-870b-3ed2558f13f7")
+		)
+		(pin "1"
+			(uuid "5ca714e6-168a-469d-8655-bd374b2487ec")
+		)
+		(instances
+			(project "tesseract"
+				(path "/05ebba89-9ba9-43fd-9601-006823b523e2"
+					(reference "R19")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:C_Small")
 		(at 62.23 24.13 0)
 		(unit 1)
@@ -14971,119 +15192,6 @@
 		)
 	)
 	(symbol
-		(lib_id "KiCad:Conn_01x12")
-		(at 278.13 133.35 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "368ea67f-cf88-41bd-af6d-2aab959f7c03")
-		(property "Reference" "J3"
-			(at 280.67 133.3499 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "Conn_01x12"
-			(at 280.67 135.8899 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Connector_FFC-FPC:Hirose_FH12-12S-0.5SH_1x12-1MP_P0.50mm_Horizontal"
-			(at 278.13 133.35 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 278.13 133.35 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Generic connector, single row, 01x12, script generated (kicad-library-utils/schlib/autogen/connector/)"
-			(at 278.13 133.35 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "7"
-			(uuid "b36c71c5-c5ef-4cec-b7a4-b4efd8fcbdf8")
-		)
-		(pin "5"
-			(uuid "59c22d86-47de-4493-aa02-5e990ebc3e9d")
-		)
-		(pin "8"
-			(uuid "c2195177-2055-4753-8e72-a767314968c4")
-		)
-		(pin "11"
-			(uuid "c001d270-0784-4519-82be-cf53472a37e6")
-		)
-		(pin "6"
-			(uuid "85b53a8a-55a0-4156-bea1-1d106c940fd0")
-		)
-		(pin "4"
-			(uuid "7f5952fc-e58f-413b-a9ba-cc6414e1e964")
-		)
-		(pin "10"
-			(uuid "16a609a9-60fa-43a9-b1b8-df06e12fcaa6")
-		)
-		(pin "12"
-			(uuid "c0cece38-58b6-4270-adc2-794f05dfa7f8")
-		)
-		(pin "2"
-			(uuid "d192e5ef-c21c-4b18-a996-87f49d200feb")
-		)
-		(pin "9"
-			(uuid "f770acc1-d3a6-49f3-92e3-7f0fa563eaee")
-		)
-		(pin "3"
-			(uuid "d36a10f0-08cd-4473-a4fb-c3955229eac5")
-		)
-		(pin "1"
-			(uuid "0460e03f-85da-455d-bdd7-f731f5f8fc03")
-		)
-		(instances
-			(project "tesseract"
-				(path "/05ebba89-9ba9-43fd-9601-006823b523e2"
-					(reference "J3")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "Switch:SW_Push")
 		(at 179.07 130.81 0)
 		(unit 1)
@@ -15519,6 +15627,84 @@
 			(project "tesseract"
 				(path "/05ebba89-9ba9-43fd-9601-006823b523e2"
 					(reference "C27")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:VBUS")
+		(at 38.1 173.99 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "452e59ae-8d7d-4663-9465-b273dc439942")
+		(property "Reference" "#PWR047"
+			(at 38.1 177.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "VBUS"
+			(at 38.1 168.91 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 38.1 173.99 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 38.1 173.99 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"VBUS\""
+			(at 38.1 173.99 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "f17bfbd2-60c5-41b4-9a04-2d6e3983c816")
+		)
+		(instances
+			(project "tesseract"
+				(path "/05ebba89-9ba9-43fd-9601-006823b523e2"
+					(reference "#PWR047")
 					(unit 1)
 				)
 			)
@@ -21210,101 +21396,6 @@
 		)
 	)
 	(symbol
-		(lib_id "Regulator_Linear:XC6206PxxxMR")
-		(at 127 154.94 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "b79eea95-ae3c-4437-a744-ac54d566222f")
-		(property "Reference" "U4"
-			(at 127 148.59 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "XC6206PxxxMR"
-			(at 127 151.13 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Package_TO_SOT_SMD:SOT-23-3"
-			(at 127 149.225 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-					(italic yes)
-				)
-			)
-		)
-		(property "Datasheet" "https://www.torexsemi.com/file/xc6206/XC6206.pdf"
-			(at 127 154.94 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Positive 60-250mA Low Dropout Regulator, Fixed Output, SOT-23"
-			(at 127 154.94 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MPN" "C5446"
-			(at 127 154.94 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "36587624-6766-4a51-9f58-eadc515701ed")
-		)
-		(pin "3"
-			(uuid "246fd1aa-3f43-49c1-a4b7-00ba6cb42475")
-		)
-		(pin "1"
-			(uuid "91349a0a-7e3f-4066-b0b3-973130fb52a7")
-		)
-		(instances
-			(project "tesseract"
-				(path "/05ebba89-9ba9-43fd-9601-006823b523e2"
-					(reference "U4")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "Device:C_Small")
 		(at 82.55 24.13 0)
 		(unit 1)
@@ -21731,6 +21822,100 @@
 			(project "tesseract"
 				(path "/05ebba89-9ba9-43fd-9601-006823b523e2"
 					(reference "C12")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Regulator_Linear:AMS1117-3.3")
+		(at 127 154.94 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "c66615ed-926b-4978-a41d-2c9615ba2938")
+		(property "Reference" "U7"
+			(at 127 148.59 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "AMS1117-3.3"
+			(at 127 151.13 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Package_TO_SOT_SMD:SOT-223-3_TabPin2"
+			(at 127 149.86 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "http://www.advanced-monolithic.com/pdf/ds1117.pdf"
+			(at 129.54 161.29 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "1A Low Dropout regulator, positive, 3.3V fixed output, SOT-223"
+			(at 127 154.94 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "C6186"
+			(at 127 154.94 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "93bb8dbf-f411-4716-ab64-d7ca5f92febd")
+		)
+		(pin "2"
+			(uuid "28406327-43cf-49b4-a03a-35c4b4982472")
+		)
+		(pin "3"
+			(uuid "d95a5d7f-c9c1-4a7c-bdf8-1523b57b664f")
+		)
+		(instances
+			(project "tesseract"
+				(path "/05ebba89-9ba9-43fd-9601-006823b523e2"
+					(reference "U7")
 					(unit 1)
 				)
 			)
@@ -23095,6 +23280,85 @@
 			(project "tesseract"
 				(path "/05ebba89-9ba9-43fd-9601-006823b523e2"
 					(reference "#PWR053")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 85.09 179.07 0)
+		(mirror y)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "e64c721f-5303-4f32-bc8b-3b845205564c")
+		(property "Reference" "#PWR046"
+			(at 85.09 185.42 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 85.09 184.15 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 85.09 179.07 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 85.09 179.07 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 85.09 179.07 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "8157f93d-5f64-4296-ac3d-68c64ca24f8d")
+		)
+		(instances
+			(project "tesseract"
+				(path "/05ebba89-9ba9-43fd-9601-006823b523e2"
+					(reference "#PWR046")
 					(unit 1)
 				)
 			)

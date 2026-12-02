@@ -18,6 +18,7 @@ microSD card receptacle,1,$0.061,https://www.lcsc.com/product-detail/C7529389.ht
 0603 27Ω resistor,2,$0.007,https://www.lcsc.com/product-detail/C25190.html
 0402 33Ω resistor,1,$0.008,https://www.lcsc.com/product-detail/C25105.html
 0402 1KΩ resistor,2,$0.008,https://www.lcsc.com/product-detail/C11702.html
+0603 100Ω resistor,1,$0.001,https://www.lcsc.com/product-detail/C22775.html
 0603 2Ω resistor,2,$0.006,https://www.lcsc.com/product-detail/C22977.html
 USB-C receptacle,1,$0.172,https://www.lcsc.com/product-detail/C165948.html
 12-pin 0.5mm pitch FPC connector,1,$0.088,https://www.lcsc.com/product-detail/C51901313.html
@@ -28,7 +29,7 @@ PAM8403D,1,$0.267,https://www.lcsc.com/product-detail/C5122557.html
 PJ-242 switching audio jack,1,$0.138,https://www.lcsc.com/product-detail/C431536.html
 8Ω 0.5W 20mm speaker,1,$2.690,https://www.aliexpress.us/item/3256809939513877.html
 IP5306,1,$0.299,https://www.lcsc.com/product-detail/C181692.html
-XC6206P332MR,1,$0.147,https://www.lcsc.com/product-detail/C5446.html
+AMS1117-3.3,1,$0.202,https://www.lcsc.com/product-detail/C6186.html
 3.7V 2000mAh lithium polymer battery,1,$6.990,https://www.aliexpress.us/item/3256802733222186.html
 AS5600-ASOT,1,$1.436,https://www.lcsc.com/product-detail/C499458.html
 Diametric magnet,1,$0.199,https://www.aliexpress.us/item/3256810578708839.html
